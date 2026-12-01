@@ -1,0 +1,10 @@
+# Original full-size photos (the site uses the web-sized copies in assets/img)
+images/
+
+# Local Claude / preview settings
+.claude/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
